@@ -1,0 +1,1 @@
+# switchbot_api_desktop_app
